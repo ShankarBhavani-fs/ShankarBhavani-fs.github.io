@@ -37,7 +37,7 @@ const Education: React.FC = () => {
       status: "current",
       logo: FaGraduationCap,
       achievements: [
-        "Graduate Research Assistant",
+        "Full Stack Developer",
         "AI software Track"
       ],
       coursework: [

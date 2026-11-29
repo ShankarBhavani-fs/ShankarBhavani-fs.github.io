@@ -398,3 +398,162 @@
   line-height: 1;
   margin: 0;
 }
+
+/* === Card content (tagline, tags, highlights) === */
+.project-tagline {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #6b4a35;
+  text-align: center;
+  margin: 0 0 12px;
+  padding: 0 6px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.project-tags .project-category {
+  margin-bottom: 0;
+}
+
+.highlights-list {
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+  text-align: left;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.highlights-list li {
+  position: relative;
+  padding-left: 16px;
+  margin-bottom: 8px;
+  font-size: 0.84rem;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.97);
+}
+
+.highlights-list li::before {
+  content: '>';
+  position: absolute;
+  left: 0;
+  font-weight: 700;
+  color: #fff;
+}
+
+/* === More projects (collapsed list) === */
+.more-projects {
+  max-width: 1200px;
+  margin: 30px auto 0;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.more-projects-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 140, 66, 0.5);
+  background: rgba(255, 140, 66, 0.1);
+  color: #d2691e;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.more-projects-toggle:hover {
+  background: rgba(255, 140, 66, 0.2);
+  transform: translateY(-2px);
+}
+
+.more-chevron {
+  transition: transform 0.3s ease;
+}
+
+.more-chevron.open {
+  transform: rotate(180deg);
+}
+
+.more-projects-list {
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  text-align: left;
+}
+
+.more-project-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(255, 140, 66, 0.25);
+  animation: moreFadeIn 0.4s ease;
+}
+
+.more-project-emoji {
+  font-size: 1.8rem;
+}
+
+.more-project-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.more-project-title {
+  font-weight: 700;
+  color: #2c1810;
+}
+
+.more-project-tagline {
+  font-size: 0.85rem;
+  color: #6b4a35;
+  margin: 2px 0 6px;
+}
+
+.more-project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.more-project-meta .project-category {
+  margin-bottom: 0;
+  font-size: 0.72rem;
+  padding: 2px 8px;
+}
+
+.more-project-tech {
+  font-size: 0.75rem;
+  color: #8b6f47;
+}
+
+.more-project-link {
+  color: #d2691e;
+  padding: 8px;
+}
+
+@media (max-width: 768px) {
+  .more-projects-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@keyframes moreFadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}

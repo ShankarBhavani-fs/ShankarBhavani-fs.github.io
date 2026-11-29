@@ -15,7 +15,6 @@ import {
   FaAws,
   FaLinux,
   FaServer, 
-  FaUbuntu,
   FaRobot,
   FaBrain,
   FaSearch,
@@ -43,7 +42,29 @@ import {
   SiPostman,
   SiGo,
   SiSupabase,
-  SiFirebase
+  SiFirebase,
+  SiCplusplus,
+  SiNextdotjs,
+  SiVuedotjs,
+  SiRedux,
+  SiElectron,
+  SiFastapi,
+  SiFlask,
+  SiExpress,
+  SiGraphql,
+  SiRedis,
+  SiSqlite,
+  SiAmazondynamodb,
+  SiKubernetes,
+  SiTerraform,
+  SiGithubactions,
+  SiGrafana,
+  SiApache,
+  SiPm2,
+  SiLangchain,
+  SiSqlalchemy,
+  SiJsonwebtokens,
+  SiBox
 } from "react-icons/si";
 import "./Skills.css";
 
@@ -63,76 +84,43 @@ const Skills: React.FC = () => {
 
   const getIconColor = (skillName: string): string => {
     const colors: { [key: string]: string } = {
-      // Programming Languages
-      'Python': '#3776ab',
-      'Java': '#ed8b00',
-      'JavaScript': '#f7df1e',
-      'TypeScript': '#3178c6',
-      'Node.js': '#339933',
-      'Go': '#00add8',
-      'SQL': '#336791',
-      'Bash': '#4eaa25',
-      'Shell Scripting': '#89e051',
-      
-      // AI & Machine Learning
-      'Generative AI': '#ff6b6b',
-      'Agentic AI': '#4ecdc4',
-      'RAG Systems': '#45b7d1',
-      'Machine Learning': '#96ceb4',
-      'AI Automation': '#ffeaa7',
-      'Neural Networks': '#dda0dd',
-      'MCP Server': '#8b5cf6',
-      'Model Optimization': '#f59e0b',
-      'Prompt Engineering': '#ec4899',
-      'LLM Integration': '#06b6d4',
-      
-      // Web & API Development
-      'React': '#61dafb',
-      'Angular': '#dd0031',
-      'HTML5': '#e34f26',
-      'CSS3': '#1572b6',
-      'Swagger/OpenAPI': '#85ea2d',
-      'REST APIs': '#61dafb',
-      'GraphQL': '#e10098',
-      
+      // Languages
+      'Python': '#3776ab', 'Go': '#00add8', 'JavaScript': '#f7df1e', 'TypeScript': '#3178c6',
+      'SQL': '#336791', 'Java': '#ed8b00', 'C++': '#00599c', 'Bash': '#4eaa25',
+
+      // AI & LLM
+      'RAG': '#45b7d1', 'MCP': '#8b5cf6', 'ADK': '#4285f4', 'LLM APIs': '#06b6d4',
+      'LangChain': '#1c9c8c', 'LangGraph': '#2f9e8f', 'Embeddings': '#dda0dd', 'Vector Search': '#96ceb4',
+      'Agentic Workflows': '#4ecdc4', 'Guardrails': '#f59e0b', 'Prompt Engineering': '#ec4899',
+      'LoRA': '#ff6b6b', 'Knowledge Graphs': '#0ea5e9',
+
+      // Frontend
+      'React': '#61dafb', 'Next.js': '#9ca3af', 'Angular': '#dd0031', 'Vue.js': '#42b883', 'Redux': '#764abc',
+      'Electron': '#47848f', 'HTML5': '#e34f26', 'CSS3': '#1572b6', 'SEO': '#22c55e', 'Web Performance': '#f59e0b',
+
+      // Backend & APIs
+      'FastAPI': '#009688', 'Flask': '#9ca3af', 'Node.js': '#339933', 'Express.js': '#9ca3af', 'REST APIs': '#61dafb',
+      'GraphQL': '#e10098', 'gRPC': '#2dd4bf', 'WebSockets': '#f97316', 'Microservices': '#9c27b0',
+      'Distributed Systems': '#6366f1', 'OAuth2': '#eb5424', 'SAML SSO': '#0ea5e9', 'JWT': '#d63aff',
+      'RBAC': '#f59e0b', 'SMTP': '#ef4444',
+
       // Cloud & DevOps
-      'Azure': '#0078d4',
-      'AWS': '#ff9900',
-      'GCP': '#4285f4', // Google Blue
-      'Docker': '#2496ed',
-      'Azure DevOps': '#0078d4',
-      
-      // Database & Tools
-      'MySQL': '#4479a1',
-      'PostgreSQL': '#336791',
-      'MongoDB': '#47a248',
-      'Supabase': '#3ecf8e',
-      'Firebase': '#ffca28',
-      'Firestore': '#ffa611',
-      'phpMyAdmin': '#6c78af',
-      'Git': '#f05032',
-      'Jenkins': '#d33833',
-      'Postman': '#ff6c37',
-      'SDK Development': '#4caf50',
-      'Microservices': '#9c27b0',
-      
-      // Automation & Platforms
-      'n8n Automation': '#ea4b71',
-      'Ubuntu/Snap': '#e95420',
-      'Linux': '#fcc624',
-      'VS Code': '#007acc',
-      'Agile/Scrum': '#0052cc',
-      
+      'AWS': '#ff9900', 'GCP': '#4285f4', 'Azure': '#0078d4', 'Docker': '#2496ed', 'Kubernetes': '#326ce5',
+      'Terraform': '#844fba', 'Linux': '#fcc624', 'Jenkins': '#d33833', 'Azure DevOps': '#0078d4',
+      'GitHub Actions': '#2088ff', 'CI/CD': '#4caf50', 'Grafana': '#f46800', 'MLOps': '#a855f7',
+      'Apache': '#d22128', 'PM2': '#2b037a',
+
+      // Databases & Tools
+      'PostgreSQL': '#336791', 'MySQL': '#4479a1', 'SQLite': '#0f80cc', 'MongoDB': '#47a248',
+      'DynamoDB': '#4053d6', 'Redis': '#dc382d', 'Supabase': '#3ecf8e', 'Firebase': '#ffca28',
+      'SQLAlchemy': '#d71f00', 'Git': '#f05032', 'Postman': '#ff6c37', 'Box API': '#0061d5',
+
       // Leadership & Soft Skills
-      'Leadership': '#ff6b35',
-      'Mindful Resilience': '#e74c3c',
-      'Team Collaboration': '#3498db',
-      'Problem Solving': '#f39c12',
-      'Communication': '#9b59b6',
-      'Adaptability': '#1abc9c'
+      'Leadership': '#ff6b35', 'Mindful Resilience': '#e74c3c', 'Team Collaboration': '#3498db',
+      'Problem Solving': '#f39c12', 'Communication': '#9b59b6', 'Adaptability': '#1abc9c'
     };
-    
-    return colors[skillName] || '#666666';
+
+    return colors[skillName] || '#ff8c42';
   };
 
   const skillsData: SkillCategory[] = [
@@ -144,76 +132,105 @@ const Skills: React.FC = () => {
         { name: "Go", icon: SiGo },
         { name: "JavaScript", icon: FaJs },
         { name: "TypeScript", icon: SiTypescript },
-        { name: "Java", icon: FaJava },
-        { name: "Node.js", icon: FaNodeJs },
         { name: "SQL", icon: FaDatabase },
+        { name: "Java", icon: FaJava },
+        { name: "C++", icon: SiCplusplus },
         { name: "Bash", icon: FaLinux },
-        { name: "Shell Scripting", icon: FaFileCode },
       ],
     },
     {
-      title: "AI & Machine Learning",
+      title: "AI & LLM Engineering",
       icon: FaRobot,
       skills: [
-        { name: "Gen AI", icon: FaBrain },
-        { name: "Agentic AI", icon: FaRobot },
-        { name: "RAG Systems", icon: FaSearch },
+        { name: "RAG", icon: FaSearch },
         { name: "MCP", icon: FaCogs },
-        { name: "Model Optimization", icon: FaChartLine },
+        { name: "ADK", icon: FaRobot },
+        { name: "LLM APIs", icon: FaBrain },
+        { name: "LangChain", icon: SiLangchain },
+        { name: "LangGraph", icon: FaProjectDiagram },
+        { name: "Embeddings", icon: FaBrain },
+        { name: "Vector Search", icon: FaSearch },
+        { name: "Agentic Workflows", icon: FaRobot },
+        { name: "Guardrails", icon: FaCogs },
         { name: "Prompt Engineering", icon: FaBrain },
-        { name: "LLM Integration", icon: FaRobot },
-        { name: "AI Automation", icon: FaCogs },
+        { name: "LoRA", icon: FaChartLine },
+        { name: "Knowledge Graphs", icon: FaProjectDiagram },
       ],
     },
     {
-      title: "Web & API Development",
+      title: "Frontend & Web",
       icon: FaReact,
       skills: [
         { name: "React", icon: FaReact },
+        { name: "Next.js", icon: SiNextdotjs },
         { name: "Angular", icon: FaAngular },
-        { name: "Microservices", icon: FaProjectDiagram },
-        { name: "Swagger/OpenAPI", icon: FaFileCode },
-        { name: "REST APIs", icon: FaExchangeAlt },
+        { name: "Vue.js", icon: SiVuedotjs },
+        { name: "Redux", icon: SiRedux },
+        { name: "Electron", icon: SiElectron },
         { name: "HTML5", icon: FaHtml5 },
         { name: "CSS3", icon: FaCss3Alt },
+        { name: "SEO", icon: FaSearch },
+        { name: "Web Performance", icon: FaChartLine },
+      ],
+    },
+    {
+      title: "Backend & APIs",
+      icon: FaServer,
+      skills: [
+        { name: "FastAPI", icon: SiFastapi },
+        { name: "Flask", icon: SiFlask },
+        { name: "Node.js", icon: FaNodeJs },
+        { name: "Express.js", icon: SiExpress },
+        { name: "REST APIs", icon: FaExchangeAlt },
+        { name: "GraphQL", icon: SiGraphql },
+        { name: "gRPC", icon: FaExchangeAlt },
+        { name: "WebSockets", icon: FaExchangeAlt },
+        { name: "Microservices", icon: FaProjectDiagram },
+        { name: "Distributed Systems", icon: FaProjectDiagram },
+        { name: "OAuth2", icon: FaCogs },
+        { name: "SAML SSO", icon: FaCogs },
+        { name: "JWT", icon: SiJsonwebtokens },
+        { name: "RBAC", icon: FaUsers },
+        { name: "SMTP", icon: FaFileCode },
       ],
     },
     {
       title: "Cloud & DevOps",
       icon: FaCloud,
       skills: [
-        { name: "Azure", icon: FaCloud },
         { name: "AWS", icon: FaAws },
         { name: "GCP", icon: FaGoogle },
+        { name: "Azure", icon: FaCloud },
         { name: "Docker", icon: FaDocker },
+        { name: "Kubernetes", icon: SiKubernetes },
+        { name: "Terraform", icon: SiTerraform },
+        { name: "Linux", icon: FaLinux },
+        { name: "Jenkins", icon: FaJenkins },
         { name: "Azure DevOps", icon: FaServer },
+        { name: "GitHub Actions", icon: SiGithubactions },
+        { name: "CI/CD", icon: FaTasks },
+        { name: "Grafana", icon: SiGrafana },
+        { name: "MLOps", icon: FaChartLine },
+        { name: "Apache", icon: SiApache },
+        { name: "PM2", icon: SiPm2 },
       ],
     },
     {
-      title: "Database & Tools",
+      title: "Databases & Tools",
       icon: FaDatabase,
       skills: [
-        { name: "MySQL", icon: SiMysql },
         { name: "PostgreSQL", icon: SiPostgresql },
+        { name: "MySQL", icon: SiMysql },
+        { name: "SQLite", icon: SiSqlite },
         { name: "MongoDB", icon: SiMongodb },
+        { name: "DynamoDB", icon: SiAmazondynamodb },
+        { name: "Redis", icon: SiRedis },
         { name: "Supabase", icon: SiSupabase },
         { name: "Firebase", icon: SiFirebase },
-        { name: "phpMyAdmin", icon: FaDatabase },
-        { name: "SDK Development", icon: FaCode },
+        { name: "SQLAlchemy", icon: SiSqlalchemy },
         { name: "Git", icon: FaGitAlt },
-        { name: "Jenkins", icon: FaJenkins },
         { name: "Postman", icon: SiPostman },
-      ],
-    },
-    {
-      title: "Automation & Platforms",
-      icon: FaCogs,
-      skills: [
-        { name: "n8n Automation", icon: FaCogs },
-        { name: "Ubuntu/Snap", icon: FaUbuntu },
-        { name: "Linux", icon: FaLinux },
-        { name: "VS Code", icon: FaCode },
-        { name: "Agile/Scrum", icon: FaTasks },
+        { name: "Box API", icon: SiBox },
       ],
     },
     {

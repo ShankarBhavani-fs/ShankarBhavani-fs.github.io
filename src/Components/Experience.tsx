@@ -11,7 +11,6 @@ import {
   FaGitAlt,
   FaBuilding,
 } from "react-icons/fa";
-import { SiLinux, SiReact } from "react-icons/si";
 import "./Experience.css";
 
 interface Achievement {
@@ -42,82 +41,60 @@ const Experience: React.FC = () => {
       id: 1,
       company: "University of Illinois at Chicago",
       logo: FaUniversity,
-      position: "Graduate Research Assistant",
-      duration: "Aug 2025 – Present",
+      position: "Full Stack Developer",
+      duration: "May 2025 – Present",
       location: "Chicago, IL",
       type: "part-time",
       description:
-        "Currently working as a Graduate Research Assistant at UIC College of Engineering, developing full-stack applications and research tools using modern web technologies.",
+        "Build, deploy and support production applications for the UIC College of Engineering (6+ departments), including the student hiring platforms and an internal developer project-management platform.",
       achievements: [
         {
-          icon: FaLaptopCode,
-          title: "Full-Stack Development",
-          description: "Developing web applications using React, Node.js, and MySQL",
-          impact: "Enhanced research productivity",
+          icon: FaRocket,
+          title: "Batch Hiring Automation",
+          description:
+            "Replaced an Outlook-and-spreadsheet process with batched MySQL processing in the hiring apps",
+          impact: "200+ applications: ~1 month → 1,000 in ~5 seconds",
         },
         {
-          icon: FaDatabase,
-          title: "Database Management",
-          description: "Managing databases using MySQL and phpMyAdmin",
-          impact: "Improved data accessibility for research",
+          icon: FaLaptopCode,
+          title: "Hiring Platform at Scale",
+          description:
+            "Owned 7+ stage hiring workflows with SAML SSO and role-based access for HR, managers and faculty",
+          impact: "~5,000-student pool · 300+ hires supported",
         },
       ],
-      technologies: ["React", "Node.js", "MySQL", "phpMyAdmin", "JavaScript", "HTML5", "CSS3"],
+      technologies: ["React", "TypeScript", "Node.js", "Express.js", "MySQL", "Next.js", "SAML SSO", "Box API", "PM2", "Apache"],
     },
     {
       id: 2,
       company: "Bosch Rexroth USA",
       logo: FaBuilding,
-      position: "Software Engineering Intern",
+      position: "Graduate Summer Intern",
       duration: "Jun 2025 – Aug 2025",
       location: "Hoffman Estates, IL",
       type: "internship",
       description:
-        "Internship focused on industrial automation solutions and software development for manufacturing systems.",
+        "Built Python automation integrations on the Rexroth EAL SDK, an inventory application and a rule-based expert system for industrial data.",
       achievements: [
         {
           icon: FaCogs,
-          title: "Automation Solutions",
-          description: "Worked on industrial automation software development",
-          impact: "Gained expertise in manufacturing software systems",
-        },
-        {
-          icon: FaCode,
-          title: "Software Development",
-          description: "Contributed to software projects using various technologies",
-          impact: "Enhanced development skills",
-        },
-      ],
-      technologies: ["Python", "Java", "REST APIs", "Microservices", "Jenkins", "Git"],
-    },
-    {
-      id: 3,
-      company: "University of Illinois at Chicago",
-      logo: FaUniversity,
-      position: "Graduate Hourly - Web Developer",
-      duration: "May 2025 – Aug 2025",
-      location: "Chicago, IL",
-      type: "part-time",
-      description:
-        "Worked as a web developer for UIC College of Engineering, developing and maintaining web applications and digital solutions.",
-      achievements: [
-        {
-          icon: SiReact,
-          title: "Web Development",
-          description: "Built responsive web applications using React and modern frameworks",
-          impact: "Improved user experience for college systems",
+          title: "Rule-Based Expert System",
+          description:
+            "Prototype that ingests MQTT / OPC UA data from ctrlX DATA LAYER and recommends experiments or flags anomalies, with a full audit trace",
+          impact: "Passed expert review on 10+ experiment types",
         },
         {
           icon: FaDatabase,
-          title: "Database Integration",
-          description: "Integrated MySQL databases with web applications",
-          impact: "Enhanced data management capabilities",
+          title: "Hardware Inventory App",
+          description:
+            "Desktop app (React, Node.js, SQLite) with Kanban-style device tracking for the Hoffman Estates site",
+          impact: "30+ products · 500+ devices tracked",
         },
       ],
-      technologies: ["React", "Node.js", "MySQL", "phpMyAdmin", "JavaScript", "TypeScript", "HTML5", "CSS3"],
+      technologies: ["Python", "Rexroth EAL SDK", "React", "Node.js", "SQLite", "MQTT", "OPC UA", "JSON/YAML"],
     },
     {
-      id: 4,
+      id: 3,
       company: "Bosch Global Software Technologies",
       logo: FaBuilding,
       position: "Senior Software Engineer",
@@ -125,25 +102,27 @@ const Experience: React.FC = () => {
       location: "Bangalore, India",
       type: "full-time",
       description:
-        "Led development of enterprise automation solutions and validation frameworks, driving significant improvements in system performance and efficiency.",
+        "Owned Go microservices (Task Manager, Storage, Network) for a Linux-based industrial automation platform, and mentored junior developers.",
       achievements: [
         {
           icon: FaRocket,
-          title: "ctrlX Automation Platform",
-          description: "Led development of task manager services using Angular and Golang",
-          impact: "Improved system efficiency by 20%",
+          title: "Task Manager Performance",
+          description:
+            "Concurrency, polling and synchronization improvements to the Go service and its Angular UI",
+          impact: "15% faster processing · ~4 s lower update latency",
         },
         {
-          icon: FaCogs,
-          title: "App Validation Framework",
-          description: "Built scalable validation system with microservices architecture",
-          impact: "Reduced validation time by 92%",
+          icon: FaServer,
+          title: "API Latency",
+          description:
+            "Query optimization, N+1 elimination and caching across 30+ SQL-backed REST endpoints",
+          impact: "~200 ms → 140–150 ms (25–30% faster)",
         },
       ],
-      technologies: ["Angular", "Golang", "Microservices", "Jenkins", "Docker", "Kubernetes", "SDK Development"],
+      technologies: ["Go", "gRPC", "Protocol Buffers", "Angular", "TypeScript", "SQL", "Jenkins", "Azure Pipelines", "Docker"],
     },
     {
-      id: 5,
+      id: 4,
       company: "Bosch Global Software Technologies",
       logo: FaBuilding,
       position: "Software Engineer",
@@ -151,25 +130,27 @@ const Experience: React.FC = () => {
       location: "Bangalore, India",
       type: "full-time",
       description:
-        "Developed industrial automation solutions and optimized system performance through innovative software engineering approaches.",
+        "Helped lead an automated application-validation platform for the ctrlX WORLD industrial app store, covering security, resource and license checks.",
       achievements: [
         {
-          icon: FaServer,
-          title: "REST API Optimization",
-          description: "Optimized communication protocols and data handling",
-          impact: "Improved API communication speed by 25%",
+          icon: FaCogs,
+          title: "Automated App Validation",
+          description:
+            "Rule-driven Go framework (30+ artifact checks, 50+ base rules) replacing manual validation",
+          impact: "~4 days → 5 hours per validation",
         },
         {
-          icon: SiLinux,
-          title: "Linux Kernel Optimization",
-          description: "Refined kernel configurations for industrial automation",
-          impact: "Enhanced performance by 4 seconds",
+          icon: FaRocket,
+          title: "Validation at Scale",
+          description:
+            "Delivered to Bosch teams in Germany and Italy, and made the final sign-off call on each app",
+          impact: "100+ apps validated · 50+ onboarded · 30+ users",
         },
       ],
-      technologies: ["Angular", "Golang", "Linux", "REST APIs", "Docker", "Jenkins", "Git", "Python"],
+      technologies: ["Go", "SQLite", "Angular", "React", "TypeScript", "Electron", "Snap", "WebSockets", "REST APIs"],
     },
     {
-      id: 6,
+      id: 5,
       company: "Accenture",
       logo: FaBuilding,
       position: "Associate Software Engineer",

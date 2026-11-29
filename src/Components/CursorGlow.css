@@ -1,0 +1,46 @@
+.cursor-glow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 188px;
+  height: 188px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  will-change: transform;
+}
+
+.cursor-glow.visible {
+  opacity: 1;
+}
+
+/* Light mode: soft shadow under the cursor */
+.cursor-glow {
+  background: radial-gradient(
+    circle,
+    rgba(44, 24, 16, 0.22) 0%,
+    rgba(44, 24, 16, 0.1) 35%,
+    transparent 70%
+  );
+  mix-blend-mode: multiply;
+}
+
+/* Dark mode: glow in the dark */
+[data-theme="dark"] .cursor-glow {
+  background: radial-gradient(
+    circle,
+    rgba(255, 140, 66, 0.3) 0%,
+    rgba(255, 140, 66, 0.12) 35%,
+    transparent 70%
+  );
+  mix-blend-mode: screen;
+}
+
+/* Hidden on touch devices and for reduced-motion users */
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .cursor-glow {
+    display: none;
+  }
+}

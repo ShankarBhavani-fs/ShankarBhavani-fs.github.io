@@ -8,7 +8,9 @@ import {
   FaTimes,
   FaEnvelope,
   FaTrophy,
-  FaDownload
+  FaDownload,
+  FaMoon,
+  FaSun
 } from "react-icons/fa";
 import profileImage from "../assets/newhs-bs.jpeg";
 import resumePDF from "../data/Bhavani-Shankar_2026_Grad-FS.pdf";
@@ -26,6 +28,20 @@ const Header: React.FC = () => {
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('summary');
   const [showImageModal, setShowImageModal] = useState(false);
+  const [isDark, setIsDark] = useState(
+    () => document.documentElement.getAttribute("data-theme") === "dark"
+  );
+
+  const toggleTheme = () => {
+    const next = !isDark;
+    setIsDark(next);
+    document.documentElement.setAttribute("data-theme", next ? "dark" : "light");
+    try {
+      localStorage.setItem("theme", next ? "dark" : "light");
+    } catch {
+      /* storage unavailable */
+    }
+  };
 
   const navigationItems: NavItem[] = useMemo(() => [
     { id: 'skills', label: 'Skills', icon: FaCogs, href: '#skills' },
@@ -141,6 +157,16 @@ const Header: React.FC = () => {
             <FaDownload />
             <span>Resume</span>
           </a>
+
+          {/* Dark / Light Mode Toggle */}
+          <button
+            className="theme-toggle-btn"
+            onClick={toggleTheme}
+            aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
+            title={isDark ? "Light mode" : "Dark mode"}
+          >
+            {isDark ? <FaSun /> : <FaMoon />}
+          </button>
 
           {/* Mobile Menu Toggle */}
           <button

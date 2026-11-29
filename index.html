@@ -4,6 +4,15 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/jpeg" href="/icon-bs.jpeg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          if (!t && window.matchMedia("(prefers-color-scheme: dark)").matches) t = "dark";
+          document.documentElement.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+        } catch (e) {}
+      })();
+    </script>
     <meta name="google-site-verification" content="OcMSQ2zNaJ4N57McIXZhIIIx7DiAupc77aFJ-41d8D8" />
     <title>Bhavani Shankar | MSCS @ UIC | Ex-Bosch Software Engineer</title>
     <meta

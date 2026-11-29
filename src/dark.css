@@ -1,0 +1,249 @@
+/* === Dark Mode Overrides (activated by <html data-theme="dark">) === */
+[data-theme="dark"] body {
+  background: linear-gradient(-45deg, #120a06, #1a0f08, #231409, #2c1810, #3a1f0f, #1a0f08);
+  background-size: 400% 400%;
+  color: #f1e6dd;
+}
+
+[data-theme="dark"] .App::before {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.35), rgba(26, 15, 8, 0.2) 50%, rgba(255, 140, 66, 0.05));
+}
+
+[data-theme="dark"] .App::after {
+  opacity: 0.35;
+  filter: brightness(0.35);
+}
+
+[data-theme="dark"] section:nth-child(even) {
+  background: rgba(0, 0, 0, 0.18);
+}
+
+/* Typography */
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4,
+[data-theme="dark"] h5,
+[data-theme="dark"] h6 {
+  color: #f5ece4;
+}
+
+[data-theme="dark"] p {
+  color: #c9bcb0;
+}
+
+[data-theme="dark"] .section-title,
+[data-theme="dark"] .projects-title {
+  color: #f5ece4;
+  background: linear-gradient(135deg, #ffffff, #ff8c42);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+[data-theme="dark"] .section-subtitle,
+[data-theme="dark"] .projects-subtitle {
+  color: #b9a595;
+}
+
+/* Summary */
+[data-theme="dark"] .text-content {
+  background: rgba(44, 24, 16, 0.75);
+}
+[data-theme="dark"] .text-content:hover {
+  background: rgba(58, 31, 15, 0.9);
+}
+[data-theme="dark"] .summary-text {
+  color: #f1e6dd;
+}
+
+/* Skills */
+[data-theme="dark"] .skills-category {
+  background: rgba(44, 24, 16, 0.8);
+}
+[data-theme="dark"] .skills-category:hover {
+  background: rgba(58, 31, 15, 0.95);
+}
+[data-theme="dark"] .skill-item {
+  background: rgba(255, 255, 255, 0.06);
+}
+[data-theme="dark"] .skill-item:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+[data-theme="dark"] .category-title,
+[data-theme="dark"] .skill-name {
+  color: #f1e6dd;
+}
+
+/* Experience / Education cards & timeline boxes */
+[data-theme="dark"] .experience-card {
+  background: rgba(44, 24, 16, 0.92);
+  border-color: rgba(255, 140, 66, 0.25);
+}
+[data-theme="dark"] .company-position-box {
+  background: linear-gradient(135deg, rgba(44, 24, 16, 0.98), rgba(30, 17, 10, 0.95)) !important;
+}
+[data-theme="dark"] .company-name {
+  color: #f5ece4 !important;
+}
+[data-theme="dark"] .position-name {
+  color: #c9bcb0 !important;
+}
+[data-theme="dark"] .experience-meta,
+[data-theme="dark"] .achievement-description,
+[data-theme="dark"] .experience-description p {
+  color: #c9bcb0;
+}
+[data-theme="dark"] .achievement-card,
+[data-theme="dark"] .modal-achievement-card,
+[data-theme="dark"] .modal-tech-tag {
+  background: rgba(255, 255, 255, 0.06);
+}
+[data-theme="dark"] .achievement-card:hover,
+[data-theme="dark"] .modal-achievement-card:hover,
+[data-theme="dark"] .modal-tech-tag:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+[data-theme="dark"] .experience-card .achievement-title,
+[data-theme="dark"] .tech-title,
+[data-theme="dark"] .modal-achievement-title {
+  color: #f1e6dd;
+}
+
+/* Experience / Education modals */
+[data-theme="dark"] .experience-modal,
+[data-theme="dark"] .education-modal {
+  background: #1f120a;
+}
+[data-theme="dark"] .modal-description h3,
+[data-theme="dark"] .modal-achievements h3,
+[data-theme="dark"] .modal-technologies h3 {
+  color: #f5ece4;
+}
+[data-theme="dark"] .modal-description p,
+[data-theme="dark"] .modal-achievement-description,
+[data-theme="dark"] .modal-close {
+  color: #c9bcb0;
+}
+
+/* Projects (front of flip cards) */
+[data-theme="dark"] .flip-card-front {
+  background: linear-gradient(145deg, #1b1b25 0%, #232131 60%, #2a2233 100%);
+  border-color: rgba(255, 140, 66, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+}
+[data-theme="dark"] .flip-card-front .title {
+  color: #ffa566;
+}
+[data-theme="dark"] .skill-tag,
+[data-theme="dark"] .project-category {
+  background: rgba(255, 140, 66, 0.12);
+  color: #ffb27a;
+}
+[data-theme="dark"] .hover-text {
+  color: #a8978a;
+}
+
+/* Achievements modal */
+[data-theme="dark"] .modal-content,
+[data-theme="dark"] .certificate-item {
+  background: #1f120a;
+}
+[data-theme="dark"] .certificate-item:hover {
+  background: #2c1810;
+}
+[data-theme="dark"] .certificate-title {
+  color: #f5ece4;
+}
+
+/* Analytics modal */
+[data-theme="dark"] .analytics-modal {
+  background: linear-gradient(135deg, #1f120a 0%, #2c1810 100%);
+}
+[data-theme="dark"] .analytics-header h2,
+[data-theme="dark"] .stat-info h3 {
+  color: #f5ece4;
+}
+[data-theme="dark"] .analytics-header p,
+[data-theme="dark"] .stat-info p,
+[data-theme="dark"] .dashboard-info {
+  color: #c9bcb0;
+}
+[data-theme="dark"] .stat-note {
+  color: #a8978a;
+}
+
+/* ChatBot */
+[data-theme="dark"] .chat-modal {
+  background: #1f120a;
+}
+[data-theme="dark"] .chat-modal-content {
+  background: linear-gradient(135deg, #1a0f08 0%, #2c1810 100%);
+}
+[data-theme="dark"] .under-construction-chat h2,
+[data-theme="dark"] .feature-item {
+  color: #f5ece4;
+}
+[data-theme="dark"] .under-construction-chat p {
+  color: #c9bcb0;
+}
+[data-theme="dark"] .feature-item {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Generic cards / buttons from App.css */
+[data-theme="dark"] .card {
+  background: rgba(44, 24, 16, 0.92);
+}
+[data-theme="dark"] .btn-secondary {
+  background: rgba(44, 24, 16, 0.9);
+  color: #f5ece4;
+}
+
+/* Section backgrounds (originally light gradients) */
+[data-theme="dark"] .summary-container,
+[data-theme="dark"] .skills-section,
+[data-theme="dark"] .education-section,
+[data-theme="dark"] .experience-section,
+[data-theme="dark"] .projects-section {
+  background: linear-gradient(135deg, #17100b 0%, #1f130c 50%, #2a1810 100%);
+}
+[data-theme="dark"] .projects-section {
+  background: none;
+}
+[data-theme="dark"] .projects-section::before {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* Modal header keeps its light purple gradient in both themes -> dark text */
+[data-theme="dark"] .modal-company {
+  color: #1a0f08;
+}
+[data-theme="dark"] .modal-position {
+  color: #4a1d05 !important;
+}
+[data-theme="dark"] .modal-duration,
+[data-theme="dark"] .modal-location {
+  color: #1a0f08;
+  font-weight: 600;
+}
+
+/* Project cards: tagline, more-projects list */
+[data-theme="dark"] .project-tagline,
+[data-theme="dark"] .more-project-tagline {
+  color: #c9bcb0;
+}
+[data-theme="dark"] .more-project-item {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 140, 66, 0.3);
+}
+[data-theme="dark"] .more-project-title {
+  color: #f5ece4;
+}
+[data-theme="dark"] .more-project-tech {
+  color: #a8978a;
+}
+[data-theme="dark"] .more-projects-toggle,
+[data-theme="dark"] .more-project-link {
+  color: #ffb27a;
+}

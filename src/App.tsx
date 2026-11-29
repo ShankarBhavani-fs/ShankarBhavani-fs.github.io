@@ -8,12 +8,14 @@ import Projects from "./Components/Projects";
 import Achievements from "./Components/Achievements";
 import Footer from "./Components/Footer";
 import ChatBot from "./Components/ChatBot";
+import CursorGlow from "./Components/CursorGlow";
 import { useAnalytics } from "./hooks/useAnalytics";
 import { FaArrowUp } from "react-icons/fa";
 import AOS from "aos";
 import "aos/dist/aos.css";
 // import { Container } from "react-bootstrap";
 import "./App.css"; // Ensure App.css exists
+import "./dark.css"; // Dark mode overrides (must load after component CSS)
 
 const App: React.FC = () => {
   // Initialize analytics tracking
@@ -44,6 +46,7 @@ const App: React.FC = () => {
 
   return (
     <div className="App">
+      <CursorGlow />
       <Header />
       <main>
         <Summary />
